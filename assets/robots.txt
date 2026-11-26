@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://playfivefolds.pages.dev/sitemap.xml

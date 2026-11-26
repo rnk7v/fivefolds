@@ -1,0 +1,21 @@
+name: Verify Fivefolds
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify checked-in production snapshot
+        run: python3 tools/verify.py
+      - name: Build from source
+        run: python3 tools/build.py
+      - name: Verify rebuilt artifact
+        run: python3 tools/verify.py --rebuilt

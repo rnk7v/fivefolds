@@ -1,0 +1,12 @@
+# Local tooling and deployment metadata
+.vercel/
+.wrangler/
+.env*
+.npmrc
+node_modules/
+__pycache__/
+*.pyc
+*.log
+backups/
+.fivefolds-dist-*/
+.dist-previous-*/

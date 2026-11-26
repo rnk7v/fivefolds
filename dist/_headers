@@ -1,0 +1,14 @@
+/*
+  Content-Security-Policy: default-src 'none'; object-src 'none'; script-src 'sha256-03EWh043sNHBUdj2XSK1kxEgVCwt+oKuTZYOj/wZVCQ=' 'sha256-6NLKxrLZ35YUoZUO95q+hfJQa5bns6Le02vR1Vwrbv4='; style-src 'sha256-JrNyxtvw08jkTUKddfOUDz9ML1O5qsp/uKzmKVq7g3s='; img-src 'self' data:; font-src 'self' data:; manifest-src 'self'; connect-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+/sw.js
+  Cache-Control: no-cache, no-store, must-revalidate
+/manifest.webmanifest
+  Cache-Control: public, max-age=3600
+/icons/*
+  Cache-Control: public, max-age=604800
+/og.png
+  Cache-Control: public, max-age=604800
